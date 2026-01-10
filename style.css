@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f2f5f9;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Controls */
+.controls {
+    background: white;
+    padding: 15px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 900px;
+    border-radius: 10px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.controls input,
+.controls select {
+    padding: 10px;
+    width: 200px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.controls button {
+    padding: 10px 20px;
+    border: none;
+    background: #2c5364;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background: #203a43;
+}
+
+/* News Grid */
+.news-grid {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* News Card */
+.news-card {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-10px) scale(1.03); /* lift and slightly enlarge */
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25), 0 0 10px rgba(52, 224, 0, 0.1);
+    
+}
+.news-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.news-card:hover img {
+    transform: scale(1.1); /* zooms the image inside card */
+}
+
+
+.news-card h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+    transition: color 0.3s;
+}
+
+.news-card p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.news-card a {
+    text-decoration: none;
+    color: #2c5364;
+    font-weight: bold;
+}
